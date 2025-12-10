@@ -1,0 +1,25 @@
+name: tele_taxi
+description: A Flutter app for taxi drivers to manage payments and trips with Telebirr integration.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.1
+  qr_flutter: ^4.1.0
+  cupertino_icons: ^1.0.2
+  http: ^1.1.0
+  crypto: ^3.0.3
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true 
